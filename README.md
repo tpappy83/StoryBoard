@@ -1,6 +1,3 @@
-[Download StoryBoard README.md](https://github.com/user-attachments/files/36570218/Download.StoryBoard.README.md)
-# StoryBoard
-An AI-powered Narrative Operating System that remembers characters, tracks stories, manages plot threads, and helps writers build living story worlds.
 # StoryBoard
 
 **An AI-powered narrative operating system for writers and story-world creators.**
